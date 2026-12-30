@@ -7,7 +7,8 @@
 **Pyjsdl - Pyjs Canvas Library**
 """
 
-__version__ = '0.28'
+__libname__ = 'pyjsdl'
+__version__ = '0.29'
 
 from pyjsdl import env
 from pyjsdl import util

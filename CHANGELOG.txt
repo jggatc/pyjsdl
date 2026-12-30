@@ -1,3 +1,7 @@
+0.29    2026-12-30
+-revise display refresh.
+-add __libname__ identifier.
+
 0.28    2026-05-09
 -refactor mouse positioning.
 -add mouse get_focused method.
